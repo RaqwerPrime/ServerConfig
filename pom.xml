@@ -9,7 +9,7 @@
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>araslanov.ruslan</groupId>
-    <artifactId>configSpring</artifactId>
+    <artifactId>server-config</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>configSpring</name>
     <description>configSpring</description>
@@ -39,6 +39,10 @@
             <groupId>org.springframework.cloud</groupId>
             <artifactId>spring-cloud-config-server</artifactId>
             <version>4.3.0</version>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-security</artifactId>
         </dependency>
     </dependencies>
     <build>
